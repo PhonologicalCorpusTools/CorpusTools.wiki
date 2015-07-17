@@ -90,7 +90,7 @@ The current build process is unfortunately fairly fragmented, due to mismatches 
 
 ### Windows
 
-For Windows, `esky` is used to make the executable (due to the possibility of self updating, not working yet).  To make an installer:
+For Windows, `esky` (https://github.com/cloudmatrix/esky) is used to make the executable (due to the possibility of self updating, not working yet).  To make an installer:
 
 1. Run `python esk_setup.py bdist_esky` in the root directory, which will create a zip file in the `dist/` folder.
 2. Unzip that in the same folder.
@@ -98,4 +98,4 @@ For Windows, `esky` is used to make the executable (due to the possibility of se
 
 ### Mac
 
-For Mac, `cx_freeze` is used to make the .dmg file.  To create the DMG, run `python cx_setup.py bdist_dmg`.  The resulting DMG will be in the `dist/` folder.
+For Mac, `cx_freeze` (http://cx-freeze.readthedocs.org/en/latest/) is used to make the .dmg file.  To create the DMG, run `python cx_setup.py bdist_dmg`.  The resulting DMG will be in the `dist/` folder.
