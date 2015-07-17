@@ -86,7 +86,7 @@ In most cases it's good to maintain backwards compatibility.  When objects have 
 
 ## Executable building
 
-The current build process is unfortunately fairly fragmented.  
+The current build process is unfortunately fairly fragmented, due to mismatches in what freezer modules support on various platforms.
 
 ### Windows
 
