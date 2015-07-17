@@ -2,17 +2,17 @@ This page contains resources for developing with Phonological CorpusTools
 
 ## GUI
 
-PCT uses PyQt5, which differs from PyQt4 primarily in the location of widgets in the API (QtWidgets rather than QtGui).  The `imports.py` file should take care of this, since all GUI imports should be done there.  GUI modules should then import via `from .imports import *`.
+PCT uses PyQt5, which differs from PyQt4 primarily in the location of widgets in the API (QtWidgets rather than QtGui) and in some newer/renamed modules.  The `imports.py` file should take care of this, since all GUI imports should be done there.  GUI modules should then import via `from .imports import *`.
 
 ### Tutorials
 
-* http://www.pythoncentral.io/series/python-pyside-pyqt-tutorial/ -This page has 8 tutorials for various aspects of PySide/PyQt (using Qt4 version, so ignore the importing, but the rest should be the same).  Also note that signals in `imports.py` are imported as `Signal` (similar to PySide) rather than `pyqtSignal`.
+* http://www.pythoncentral.io/series/python-pyside-pyqt-tutorial/ - This page has 8 tutorials for various aspects of PySide/PyQt (using Qt4 version, so ignore the importing, but the rest should be the same).  Also note that signals in `imports.py` are imported as `Signal` (similar to PySide) rather than `pyqtSignal`.
 * http://zetcode.com/gui/pyqt5/ - Tutorial using PyQt5.
 
 ### API reference
 
-* PySide (https://srinikom.github.io/pyside-docs/) Generally the same as PyQt4, more python oriented documentation
-* PyQt4 (http://pyqt.sourceforge.net/Docs/PyQt4/classes.html) Same as PySide, copied from the Qt4 documentation (C++, not python, though it's pretty translatable)
+* PySide (https://srinikom.github.io/pyside-docs/) Generally the same as PyQt4, more python oriented documentation (PySide should support Qt5 in the near future).
+* PyQt4 (http://pyqt.sourceforge.net/Docs/PyQt4/classes.html) Same as PySide, copied from the Qt4 documentation (C++, not python, though it's pretty translatable).
 * Qt5 (http://doc.qt.io/qt-5/) The actual version of Qt we're using. PyQt5's documentation just links to here.
 
 ## Testing
@@ -21,14 +21,57 @@ PCT uses `pytest` as its unit testing suite.  When creating new functions or whe
 
 Examples available here: http://pytest.org/latest/example/
 
+## Documentation
+
+PCT uses `sphinx` to build its documentation.  PCT code should follow the NumPy style for documentation: https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt
+
+To generate documentation:
+
+* Make sure `sphinx` and `numpydoc` are installed (`pip install sphinx numpydoc`).
+* Change directory to `docs` (`cd CorpusTools/docs`).
+* Run `sphinx-build source build` (or `sphinx-build -b latex source build` to generate the LaTeX files for a pdf).
+* HTML documentation (or LaTeX files) will be available in `CorpusTools/docs/build`.
+* To make a pdf from LaTeX, `pdflatex` must be run on the generated LaTeX files.
+
 ## Code quality
 
 A talk I highly recommend is by Raymond Hettinger at PyCon 2015 titled "Beyond PEP 8 -- Best practices for beautiful intelligible code" available at https://www.youtube.com/watch?v=wf-BqAjZb8M.
 
+PEP8 (https://www.python.org/dev/peps/pep-0008/) is the general style guide for Python.
+
 Good blogs:
 
 * http://jeffknupp.com/
+* http://sahandsaba.com/
 * https://www.reddit.com/r/Python
+* http://gael-varoquaux.info/programming/improving-your-programming-style-in-python.html
+
+### Principles of software design
+
+Principles of object-oriented programming https://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29
+
+Additional resources:
+
+* Don't repeat yourself (http://www.artima.com/intv/dry.html)
+* Anti-patterns (http://sahandsaba.com/nine-anti-patterns-every-programmer-should-be-aware-of-with-examples.html)
+* Patterns (http://python-3-patterns-idioms-test.readthedocs.org/en/latest/PatternConcept.html, https://en.wikipedia.org/wiki/Software_design_pattern)
+
+### Code smells
+
+Code smells is a catch-all term for code that works, but is less than ideal for long term maintainability.
+
+Resources:
+
+* http://blog.codinghorror.com/code-smells/
+
+## Refactoring
+
+Refactoring is an important part of code maintenance.
+
+Resources:
+
+* http://www.diveintopython3.net/refactoring.html
+* http://electronician.hubpages.com/hub/How-To-Refactor-Code-In-Python-A-Beginners-Guide
 
 ## Executable building
 
