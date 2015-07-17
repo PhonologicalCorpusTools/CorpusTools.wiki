@@ -80,6 +80,10 @@ Resources:
 * http://www.diveintopython3.net/refactoring.html
 * http://electronician.hubpages.com/hub/How-To-Refactor-Code-In-Python-A-Beginners-Guide
 
+### Backwards compatibility
+
+In most cases it's good to maintain backwards compatibility.  When objects have new attributes that are used for functioning, compatibility checks can be added to the `__setstate__` function of the class.  `__setstate__` is called while unpickling an object, and the `state` argument it takes is a dictionary of attributes and their values.  The `corpustools/corpus/lexicon.py` file has many examples.
+
 ## Executable building
 
 The current build process is unfortunately fairly fragmented.  
