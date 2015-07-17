@@ -9,6 +9,13 @@ PCT uses PyQt5, which differs from PyQt4 primarily in the location of widgets in
 * http://www.pythoncentral.io/series/python-pyside-pyqt-tutorial/ - This page has 8 tutorials for various aspects of PySide/PyQt (using Qt4 version, so ignore the importing, but the rest should be the same).  Also note that signals in `imports.py` are imported as `Signal` (similar to PySide) rather than `pyqtSignal`.
 * http://zetcode.com/gui/pyqt5/ - Tutorial using PyQt5.
 
+### Model/View
+
+* http://doc.qt.io/qt-5/model-view-programming.html - Qt5 Model/View overview (C++)
+* http://doc.qt.io/qt-5/modelview.html - Qt5 Tutorial (C++)
+* http://www.yasinuludag.com/blog/?p=98 - Model/View tutorial (youtube videos)
+* http://files.meetup.com/2179791/pyqt-model-view-framework-overview.pdf - slides
+
 ### API reference
 
 * PySide (https://srinikom.github.io/pyside-docs/) Generally the same as PyQt4, more python oriented documentation (PySide should support Qt5 in the near future).
