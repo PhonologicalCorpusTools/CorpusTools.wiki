@@ -98,4 +98,32 @@ For Windows, `esky` (https://github.com/cloudmatrix/esky) is used to make the ex
 
 ### Mac
 
+With Anaconda (probably easiest and more reliable):
+
+#. Download Miniconda install script (https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
+#. Open terminal and go to download location (`cd ~/Downloads`)
+#. Install Miniconda (`chmod +x Miniconda3-latest-MacOSX-x86_64.sh && ./Miniconda3-latest-MacOSX-x86_64.sh -b -p ~/miniconda`)
+#. Close terminal and reopen (the command `conda list` should work in new terminal)
+#. Create `pct` environment (`conda create -c jdreaver -n pct python=3 atlas numpy scipy scikit-learn networkx pyqt5`)
+#. Activate `pct` environment (`source activate pct`)
+#. Install `python-acoustic-similarity` (`pip install acousticsim --allow-external textgrid --allow-unverified textgrid --process-dependency-links`)
+#. Install pytest (`conda install pytest`) -- Not needed for building
+#. Install pytest-qt (`git clone https://github.com/mmcauliffe/pytest-qt.git && cd pytest-qt && python setup.py install`) -- Not needed for building
+#. Install `cx_Freeze` (`pip install cx-freeze`) -- Not needed for development
+#. Get CorpusTools (`git clone https://github.com/PhonologicalCorpusTools/CorpusTools.git`)
+#. Make sure PCT works (`python CorpusTools/bin/pct_qt_debug.py`)
+#. To build (in the CorpusTools directory) run `python cx_setup.py bdist_dmg`
+
+With Macports (potentially more finicky):
+
+#. Install macports (https://www.macports.org/install.php)
+#. Install python (`sudo port install atlas python34 py34-pip py34-pyqt5`)
+#. Install prerequisites (`sudo pip-3.4 install numpy scipy skikit-learn networkx`)
+#. Install pytest (`sudo pip-3.4 install pytest`) -- Not needed for building
+#. Install pytest-qt (`git clone https://github.com/mmcauliffe/pytest-qt.git && cd pytest-qt && sudo python3.4 setup.py install`) -- Not needed for building
+#. Install `cx_Freeze` (`sudo pip-3.4 install cx-freeze`) -- Not needed for development
+#. Get CorpusTools (`git clone https://github.com/PhonologicalCorpusTools/CorpusTools.git`)
+#. Make sure PCT works (`python3.4 CorpusTools/bin/pct_qt_debug.py`)
+#. To build (in the CorpusTools directory) run `python3.4 cx_setup.py bdist_dmg`
+
 For Mac, `cx_freeze` (http://cx-freeze.readthedocs.org/en/latest/) is used to make the .dmg file.  To create the DMG, run `python cx_setup.py bdist_dmg`.  The resulting DMG will be in the `dist/` folder.
