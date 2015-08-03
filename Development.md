@@ -108,7 +108,7 @@ With Anaconda (probably easiest and more reliable):
 2. Open terminal and go to download location (`cd ~/Downloads`)
 3. Install Miniconda (`chmod +x Miniconda3-latest-MacOSX-x86_64.sh && ./Miniconda3-latest-MacOSX-x86_64.sh -b -p ~/miniconda`)
 4. Close terminal and reopen (the command `conda list` should work in new terminal)
-5. Create `pct` environment (`conda create -c jdreaver -n pct python=3 atlas numpy scipy scikit-learn networkx pyqt5`)
+5. Create `pct` environment (`conda create -c asmeurer -n pct python=3 numpy scipy scikit-learn networkx pyqt5`)
 6. Activate `pct` environment (`source activate pct`)
 7. Install `python-acoustic-similarity` (`pip install acousticsim --allow-external textgrid --allow-unverified textgrid --process-dependency-links`)
 8. Install pytest (`conda install pytest`) -- Not needed for building
