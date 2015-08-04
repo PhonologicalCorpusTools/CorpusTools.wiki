@@ -100,9 +100,9 @@ For Windows, `esky` (https://github.com/cloudmatrix/esky) is used to make the ex
 
 There are two potential ways of installing PCT and its dependencies for development and building.  The Anaconda route is simpler in some sense (and probably faster) as it doesn't involve system level installations.  Instead it uses virtual environments, so the installation is isolated from the system version of Python. The MacPorts version will involve more compilation and the potential for more issues.
 
-NB: I haven't actually tested the Anaconda installation on Macs.  It works on Ubuntu, however.
+NB: I have only tested it on MacOSX 10.8, on the same machine used to create the pyqt5 conda packages, which may be different enough from a given user's machine.
 
-Might require Xcode 5.1.1 or higher?
+Might require Xcode 5.1.1 or higher?  Maybe only 10.8+?
 
 With Anaconda (probably easiest and more reliable):
 
@@ -110,7 +110,7 @@ With Anaconda (probably easiest and more reliable):
 2. Open terminal and go to download location (`cd ~/Downloads`)
 3. Install Miniconda (`chmod +x Miniconda3-latest-MacOSX-x86_64.sh && ./Miniconda3-latest-MacOSX-x86_64.sh -b -p ~/miniconda`)
 4. Close terminal and reopen (the command `conda list` should work in new terminal)
-5. Create `pct` environment (`conda create -c asmeurer -n pct python=3 numpy scipy scikit-learn networkx pyqt5`)
+5. Create `pct` environment (`conda create -c mmcauliffe -n pct python=3 numpy scipy scikit-learn networkx pyqt5`)
 6. Activate `pct` environment (`source activate pct`)
 7. Install `python-acoustic-similarity` (`pip install acousticsim --allow-external textgrid --allow-unverified textgrid --process-dependency-links`)
 8. Install pytest (`conda install pytest`) -- Not needed for building
