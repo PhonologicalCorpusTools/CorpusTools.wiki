@@ -102,6 +102,8 @@ There are two potential ways of installing PCT and its dependencies for developm
 
 NB: I haven't actually tested the Anaconda installation on Macs.  It works on Ubuntu, however.
 
+Might require Xcode 5.1.1 or higher?
+
 With Anaconda (probably easiest and more reliable):
 
 1. Download Miniconda install script (https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh)
